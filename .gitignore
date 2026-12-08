@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment variables (secrets: DB password, JWT secret, Stripe keys, SMTP)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+# Uploaded evidence files and generated receipts/reports
+server/uploads/*
+!server/uploads/.gitkeep
+server/receipts/*
+!server/receipts/.gitkeep
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
