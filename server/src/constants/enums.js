@@ -1,0 +1,35 @@
+// Enum values from the data dictionary (Chapter 4.6.2), kept in one place
+// so models, migrations, validation and the frontend all agree.
+
+const ROLES = Object.freeze({
+  ADMIN: 'ADMIN',
+  STAFF: 'STAFF',
+  GUARD: 'GUARD',
+  STUDENT: 'STUDENT',
+});
+
+const USER_STATUS = ['ACTIVE', 'INACTIVE'];
+const VEHICLE_TYPE = ['CAR', 'MOTORCYCLE'];
+const VEHICLE_REG_STATUS = ['PENDING', 'APPROVED', 'REJECTED', 'INACTIVE'];
+const PENALTY_TYPE = ['FINE', 'REPRIMAND', 'BARRED', 'REFERRED'];
+const PENALTY_STATUS = ['UNPAID', 'PAID', 'WAIVED', 'NOT_APPLICABLE'];
+const OFFENCE_STATUS = ['OPEN', 'UNDER_APPEAL', 'RESOLVED', 'CANCELLED'];
+const EVIDENCE_FILE_TYPE = ['IMAGE', 'VIDEO', 'DOCUMENT'];
+const APPEAL_STATUS = ['PENDING', 'APPROVED', 'REJECTED'];
+const PAYMENT_STATUS = ['PENDING', 'SUCCESSFUL', 'FAILED'];
+const NOTIFICATION_TYPE = ['OFFENCE', 'REMINDER', 'APPEAL', 'PAYMENT'];
+
+module.exports = {
+  ROLES,
+  ROLE_LIST: Object.values(ROLES),
+  USER_STATUS,
+  VEHICLE_TYPE,
+  VEHICLE_REG_STATUS,
+  PENALTY_TYPE,
+  PENALTY_STATUS,
+  OFFENCE_STATUS,
+  EVIDENCE_FILE_TYPE,
+  APPEAL_STATUS,
+  PAYMENT_STATUS,
+  NOTIFICATION_TYPE,
+};
