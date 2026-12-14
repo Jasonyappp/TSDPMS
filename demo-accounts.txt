@@ -1,0 +1,36 @@
+TSDPMS demo accounts (development only, from the seed data)
+============================================================
+
+Password for EVERY account:  Password123!
+
+You can log in with the email OR the ID.
+
+Role                          Email                          ID
+----------------------------  -----------------------------  ----------
+Administrator                 admin@tsdpms.test              (none)
+Staff (FOCS)                  staff.focs@tsdpms.test         S1001
+Staff (Department of Security) staff.security@tsdpms.test    S2001
+Security Guard                guard@tsdpms.test              G3001
+Student                       student1@tsdpms.test           24WMR00001
+Student                       student2@tsdpms.test           24WMR00002
+
+Accounts you create yourself on the User Accounts page use the temporary
+password shown on the page (and printed in the backend terminal).
+
+
+If you still cannot log in
+--------------------------
+1. "Cannot reach the server": the backend is not running.
+   cd C:\Users\admin\Desktop\TSDPMS\server
+   npm run dev
+
+2. "Invalid email/ID or password" with the accounts above:
+   the demo accounts are missing or their password was reset.
+   In the server folder run ONE of these:
+
+   npm run db:seed     (adds the demo accounts if they were never added)
+   npm run db:reset    (deletes the WHOLE database and rebuilds it with
+                        the demo accounts; your test data is lost)
+
+3. "Your account has been deactivated": log in as admin and click
+   Activate on that account in User Accounts.

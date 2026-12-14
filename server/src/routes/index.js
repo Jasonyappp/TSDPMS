@@ -7,8 +7,9 @@ const router = Router();
 router.get('/health', (req, res) => res.json({ status: 'ok' }));
 router.use('/auth', require('./auth.routes'));
 
-// Sprint 2: router.use('/users', require('./user.routes'));
-// Sprint 2: router.use('/categories', require('./category.routes'));
-// Sprint 2: router.use('/offences', require('./offence.routes'));
+router.use('/users', require('./user.routes'));
+router.use('/categories', require('./category.routes'));
+router.use('/students', require('./student.routes'));
+router.use('/offences', require('./offence.routes'));
 
 module.exports = router;

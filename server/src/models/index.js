@@ -19,6 +19,7 @@ const db = {
   PaymentItem: require('./paymentItem')(sequelize),
   Receipt: require('./receipt')(sequelize),
   Notification: require('./notification')(sequelize),
+  AuditLog: require('./auditLog')(sequelize),
 };
 
 Object.values(db).forEach((model) => {

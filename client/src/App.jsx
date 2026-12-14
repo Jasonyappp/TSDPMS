@@ -9,10 +9,22 @@ import ComingSoonPage from './pages/ComingSoonPage'
 import DashboardPage from './pages/DashboardPage'
 import LoginPage from './pages/LoginPage'
 import NotFoundPage from './pages/NotFoundPage'
+import OffenceCategoriesPage from './pages/admin/OffenceCategoriesPage'
+import UserAccountsPage from './pages/admin/UserAccountsPage'
+import OffenceDetailPage from './pages/offences/OffenceDetailPage'
+import OffenceRecordsPage from './pages/offences/OffenceRecordsPage'
+import RecordOffencePage from './pages/offences/RecordOffencePage'
+
+// The detail page of an offence is open to the same roles as Offence Records.
+const OFFENCE_RECORDS = NAV_ITEMS.find((item) => item.path === '/offences')
 
 // path -> page component
 const PAGES = {
   '/dashboard': DashboardPage,
+  '/admin/users': UserAccountsPage,
+  '/admin/categories': OffenceCategoriesPage,
+  '/offences/new': RecordOffencePage,
+  '/offences': OffenceRecordsPage,
 }
 
 export default function App() {
@@ -32,6 +44,11 @@ export default function App() {
               </Route>
             )
           })}
+
+          {/* Detail pages that are not in the menu */}
+          <Route element={<ProtectedRoute roles={OFFENCE_RECORDS.roles} />}>
+            <Route path="/offences/:id" element={<OffenceDetailPage />} />
+          </Route>
 
           <Route path="*" element={<NotFoundPage />} />
         </Route>

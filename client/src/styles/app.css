@@ -108,3 +108,48 @@ body {
     padding: 1rem;
   }
 }
+
+/* Offence Categories table: keep long descriptions to one line */
+.category-description {
+  max-width: 22rem;
+}
+
+/* Record Offence: a narrow, phone-friendly column */
+.record-offence {
+  max-width: 720px;
+}
+
+.clickable-row {
+  cursor: pointer;
+}
+
+.text-pre-wrap {
+  white-space: pre-wrap;
+}
+
+/* Offence change history: a simple vertical timeline */
+.history-timeline {
+  border-left: 2px solid var(--bs-border-color);
+  margin-left: 0.4rem;
+}
+
+.history-entry {
+  position: relative;
+  padding: 0 0 1rem 1rem;
+}
+
+.history-entry:last-child {
+  padding-bottom: 0;
+}
+
+.history-entry::before {
+  content: '';
+  position: absolute;
+  left: calc(-0.4rem - 1px);
+  top: 0.35rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--bs-secondary-bg);
+  border: 2px solid var(--bs-primary);
+}

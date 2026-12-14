@@ -22,6 +22,10 @@ class ApiError extends Error {
   static notFound(message = 'Not found') {
     return new ApiError(404, message);
   }
+
+  static conflict(message = 'This record already exists', details) {
+    return new ApiError(409, message, details);
+  }
 }
 
 module.exports = ApiError;

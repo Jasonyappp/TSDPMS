@@ -37,8 +37,8 @@ module.exports = {
 
     await queryInterface.bulkInsert('staff', [
       { staff_id: 'S1001', user_id: idOf[EMAILS[1]], department: 'FOCS', position: 'Lecturer' },
-      { staff_id: 'S2001', user_id: idOf[EMAILS[2]], department: 'Security Department', position: 'Security Officer' },
-      { staff_id: 'G3001', user_id: idOf[EMAILS[3]], department: 'Security Department', position: 'Security Guard' },
+      { staff_id: 'S2001', user_id: idOf[EMAILS[2]], department: 'DOS', position: 'Security Officer' },
+      { staff_id: 'G3001', user_id: idOf[EMAILS[3]], department: 'DOS', position: 'Security Guard' },
     ]);
 
     await queryInterface.bulkInsert('student', [

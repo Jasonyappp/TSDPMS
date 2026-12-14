@@ -1,13 +1,13 @@
 'use strict';
 // Sample offence categories for development. Names, departments and amounts
-// are placeholders until they are confirmed with the Security Department and
+// are placeholders until they are confirmed with the Department of Security and
 // the faculty; the administrator can change them in the system later (UC03).
 
 const CATEGORIES = [
   {
     category_name: 'Parking Violation',
     description: 'Parking without a valid sticker, in a restricted area, in a reserved bay, or outside a marked bay.',
-    responsible_department: 'Security Department',
+    responsible_department: 'DOS',
     default_penalty_type: 'FINE',
     default_penalty: 50.0,
     payment_due_days: 14,
@@ -18,7 +18,7 @@ const CATEGORIES = [
   {
     category_name: 'Dress Code Violation',
     description: 'Attire that does not follow the University dress code.',
-    responsible_department: 'Department of Student Affairs',
+    responsible_department: 'DSA',
     default_penalty_type: 'FINE',
     default_penalty: 20.0,
     payment_due_days: 14,

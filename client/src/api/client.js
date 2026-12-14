@@ -37,4 +37,12 @@ export function getErrorMessage(error) {
   return error.response.data?.message || 'Something went wrong. Please try again.'
 }
 
+// The server's field errors ({ field, message }[]) as { field: message },
+// so a form can show each message under its own input.
+export function getFieldErrors(error) {
+  const details = error.response?.data?.details
+  if (!Array.isArray(details)) return {}
+  return Object.fromEntries(details.filter((d) => d.field).map((d) => [d.field, d.message]))
+}
+
 export default api
